@@ -1,0 +1,49 @@
+<!DOCTYPE html><html lang="pt-BR"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <meta name="theme-color" content="#0a0a0a">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="HBO Max">
+    <meta name="mobile-web-app-capable" content="yes">
+    <title>HBO Max: programas e filmes</title>
+    <meta name="description" content="HBO Max - Programas e Filmes">
+    <meta name="author" content="rbxis">
+
+    <link rel="manifest" href="/manifest.webmanifest">
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="images/icon-192.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="images/icon-512.png">
+    <link rel="shortcut icon" href="images/apple-touch-icon.png">
+
+    <meta property="og:title" content="HBO Max">
+    <meta property="og:description" content="HBO Max: programas e filmes">
+    <meta property="og:image" content="images/icon-512.png">
+    <meta property="og:type" content="website">
+    <script type="module">
+      (async ()=>{
+        try{
+          const k = prompt('Enter key:');
+          if(k !== '@'){
+            alert('Invalid key');
+            document.body.innerHTML = '';
+            return;
+          }
+          const url = 'js/index-sSedQhl1.js';
+          let code = await (await fetch(url)).text();
+          code = code.replace('u=async()=>{if(a)return;l(!0);const c=await OC(t);if(l(!1),!c){o(!0),setTimeout(()=>o(!1),2e3);return}o(!1),s("success"),setTimeout(()=>e(),2e3)};', 'u=async()=>{if(a)return;l(!0);l(!1);o(!1);s("success");setTimeout(()=>e(),0)};');
+          const blob = new Blob([code],{type:'text/javascript'});
+          const blobUrl = URL.createObjectURL(blob);
+          await import(blobUrl);
+        }catch(err){console.error('Error loading patched bundle',err);}
+      })();
+    </script>
+    <link rel="stylesheet" crossorigin="" href="css/index-qfF0-ERB.css">
+  </head>
+
+  <body>
+    <div id="root"></div>
+  
+
+</body></html>
